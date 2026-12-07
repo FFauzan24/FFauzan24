@@ -2,7 +2,7 @@
 
 Saya membuat aplikasi web dengan **PHP** dan **Laravel**.
 
-![Statistik GitHub Farhan Fauzan, kalender kontribusi, dan bahasa pemrograman](./github-metrics.svg)
+![Statistik GitHub Farhan Fauzan](./github-metrics.svg)
 
 ## Proyek pilihan
 
