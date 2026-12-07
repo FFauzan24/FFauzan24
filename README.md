@@ -1,6 +1,8 @@
-![Farhan Fauzan | Proyek web dengan PHP dan Laravel](./profile-banner.png)
+# Farhan Fauzan
 
-Halo, saya **Farhan Fauzan**. Di sini saya membagikan proyek web saya dengan PHP dan Laravel, dari aplikasi kasir hingga pemesanan tiket kereta.
+Saya membuat aplikasi web dengan **PHP** dan **Laravel**.
+
+![Statistik GitHub Farhan Fauzan, kalender kontribusi, dan bahasa pemrograman](./github-metrics.svg)
 
 ## Proyek pilihan
 
