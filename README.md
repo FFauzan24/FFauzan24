@@ -3,7 +3,8 @@
 <td width="50%" valign="top">
 <img src="./metrics-activity.svg" width="410" alt="Ringkasan GitHub dan grafik aktivitas Farhan Fauzan">
 <h3>Teknologi</h3>
-<img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,git&amp;theme=dark" width="245" alt="PHP, Laravel, JavaScript, HTML, CSS, dan Git">
+<p>PHP dan Laravel untuk aplikasi web.</p>
+<a href="https://github.com/lowlighter/metrics/blob/examples/metrics.plugin.topics.icons.svg"><img src="./metrics-topics.svg" width="252" alt="JavaScript, HTML, CSS, Git, GitHub, dan Markdown"></a>
 </td>
 <td width="50%" valign="top">
 <img src="./metrics-contributions.svg" width="410" alt="Kalender kontribusi dan bahasa dari repositori publik pilihan">
