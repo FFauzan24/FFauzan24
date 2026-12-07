@@ -17,19 +17,35 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate profile card
+      - name: Generate activity column
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ github.token }}
           user: FFauzan24
-          filename: github-metrics.svg
+          filename: metrics-activity.svg
           base: header, activity
+          config_timezone: Asia/Jakarta
+          plugins_errors_fatal: yes
+          plugin_habits: yes
+          plugin_habits_facts: no
+          plugin_habits_charts: yes
+          plugin_habits_days: 90
+      - name: Generate contributions and languages column
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ github.token }}
+          user: FFauzan24
+          filename: metrics-contributions.svg
+          base: ""
+          config_order: isocalendar, languages
           plugins_errors_fatal: yes
           extras_js: |
             for (const heading of document.querySelectorAll("h2")) {
               if (heading.textContent.trim() === "0 Languages") heading.closest("section")?.remove();
             }
           commits_authoring: .user.login, .user.name
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
           plugin_languages: yes
           plugin_languages_limit: 6
           plugin_languages_details: percentage
